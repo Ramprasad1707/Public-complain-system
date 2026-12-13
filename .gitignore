@@ -1,0 +1,6 @@
+*.class
+complaints.dat
+.idea/
+.vscode/
+*.iml
+out/
